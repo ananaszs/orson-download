@@ -10,6 +10,7 @@
 | Kokoro voice | Apache-2.0 |
 | Moonshine speech recognition | MIT |
 | sherpa-onnx wake word model (each PC downloads it from the sherpa-onnx project) | See that project |
+| Natural Earth map of the world | Public domain |
 | VT323 and JetBrains Mono fonts | SIL Open Font License 1.1, copies in `ui/fonts` |
 | Globe land shapes from Natural Earth | Public domain |
 | Weather by Open-Meteo.com | Data CC BY 4.0; free service for non-commercial use |
