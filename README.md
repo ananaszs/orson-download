@@ -19,6 +19,8 @@ After that, Orson keeps himself up to date. When you see **Update Orson** at the
 - He makes mistakes, so check anything important.
 - He can't delete, move or change your files.
 - Your chats, notes and reminders stay on your PC. He uses the internet for downloads, updates, the weather, your calendar if you add one, and the websites and searches he opens.
+- He can speak first, about a low battery or two hours of gaming. For that he checks which app is in front, only on your PC. It is never saved or sent, and you can switch it off in Settings.
+- If you download his Eyes (about 600 MB more), he can look at your screen, only when you ask. The picture is not saved and never leaves your PC.
 - The camera is off unless you turn on hand control.
 
 The free parts he is built from are listed in [THIRD-PARTY.md](THIRD-PARTY.md). Weather data by [Open-Meteo.com](https://open-meteo.com/).
